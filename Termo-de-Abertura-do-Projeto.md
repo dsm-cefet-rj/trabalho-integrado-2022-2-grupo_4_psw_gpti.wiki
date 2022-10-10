@@ -142,7 +142,7 @@ Total | R$ 14.976,56
 
 
 
-[Despesas](https://www.educamaisbrasil.com.br/cursos-e-faculdades/desenvolvimento-de-software/salario-de-desenvolvedor-de-software-carreira)
+[Salario DEV](https://www.educamaisbrasil.com.br/cursos-e-faculdades/desenvolvimento-de-software/salario-de-desenvolvedor-de-software-carreira)
 
  **Gasto com Marketing**
 
