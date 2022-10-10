@@ -18,15 +18,15 @@
 
 # Riscos 
 
-A data de entrega pode ser insuficiente ou pode apressar o projeto de uma maneira prejudicial ao mesmo.
+-A data de entrega pode ser insuficiente ou pode apressar o projeto de uma maneira prejudicial ao mesmo.
 
-Os recursos disponíveis podem mudar ao longo do projeto, atrasando-o.
+-Os recursos disponíveis podem mudar ao longo do projeto, atrasando-o.
 
-Podem haver problemas com o código devido a falta de familiaridade com a linguagem.
+-Podem haver problemas com o código devido a falta de familiaridade com a linguagem.
 
-O escopo do projeto pode mudar, e novas funcionalidades terão que ser adicionadas.
+-O escopo do projeto pode mudar, e novas funcionalidades terão que ser adicionadas.
 
-Os usuários iniciais podem ter uma resposta negativa ao software.
+-Os usuários iniciais podem ter uma resposta negativa ao software.
 
 # Recursos Disponíveis 
 
