@@ -18,19 +18,15 @@
 
 # Riscos 
 
-- Concorrência já consolidada no mercado (Subway). 
+A data de entrega pode ser insuficiente ou pode apressar o projeto de uma maneira prejudicial ao mesmo.
 
-- Tendência do mercado saturado para fast-food dificulta a aquisição de novos clientes. 
+Os recursos disponíveis podem mudar ao longo do projeto, atrasando-o.
 
-- Violação de privacidade de dados pode deixar clientes vulneráveis. 
+Podem haver problemas com o código devido a falta de familiaridade com a linguagem.
 
-- Preço base alto para média da população brasileira.
+O escopo do projeto pode mudar, e novas funcionalidades terão que ser adicionadas.
 
-- Reputação (credibilidade dos clientes).
-
-- Demandar um custo maior do que o esperado.
-
-- Necessitará de um grande investimento em marketing.
+Os usuários iniciais podem ter uma resposta negativa ao software.
 
 # Recursos Disponíveis 
 
