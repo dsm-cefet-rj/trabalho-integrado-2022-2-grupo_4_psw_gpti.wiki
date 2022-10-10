@@ -1,7 +1,9 @@
 # Business Case
 [Plano de Negócio](https://docs.google.com/spreadsheets/d/1HsOEwoeirrK3Vva4KtjWEwt52jhcivtPN61xx6wgErM/edit?hl=pt-br#gid=0)
 
-### Despesas com Desenvolvedores e Gerentes
+### Despesas 
+
+**Salário dos Desenvolvedores e Gerentes**
 
 Para calcular as despesas mensais levamos em conta quanto custaria ter 4 desenvolvedores e 4 gerentes. 
 
@@ -142,7 +144,7 @@ Total | R$ 14.976,56
 
 [Despesas](https://www.educamaisbrasil.com.br/cursos-e-faculdades/desenvolvimento-de-software/salario-de-desenvolvedor-de-software-carreira)
 
-### Despesa de Marketing
+ **Gasto com Marketing**
 
 Para calcular quanto deve ser gasto com o marketing foi levado em consideração a ferramenta [Google ADS](https://ads.google.com/home/), onde gastar 593 por mês vai trazer ao negócio em média de 520 a 1030 cliques por mês.
 
@@ -351,7 +353,7 @@ Periodo | Quantidade de Clientes | Quantidades de Vendas | Taxa churn rate
 </body>
 </html>
 
-### Media de compra por pessoa
+**Media de compra por pessoa**
 
 <html>
 <body>
@@ -708,7 +710,7 @@ Periodo | Receita | VP Receita ( r = 13,75) | Despesa | VP Despesa ( r = 13,75%)
 </html>
 
 
-### Indicadores
+**Indicadores**
 
 VPL = VPR - VPD
 
