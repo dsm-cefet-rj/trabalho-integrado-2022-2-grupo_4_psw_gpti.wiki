@@ -351,7 +351,7 @@ Periodo | Quantidade de Clientes | Quantidades de Vendas | Taxa churn rate
 </body>
 </html>
 
-## Media de compra por pessoa
+### Media de compra por pessoa
 
 <html>
 <body>
