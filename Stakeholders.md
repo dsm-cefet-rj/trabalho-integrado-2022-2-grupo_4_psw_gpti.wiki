@@ -1,12 +1,12 @@
 # Principais Stakeholders
 
-**Internos **
+**Internos**
 
 - Gestores 
 
 - Desenvolvedores 
 
-**Externos **
+**Externos**
 
 - Concorrentes (Subway) 
 
