@@ -147,7 +147,7 @@ Total | R$ 14.976,56
 
 [Salario DEV](https://www.educamaisbrasil.com.br/cursos-e-faculdades/desenvolvimento-de-software/salario-de-desenvolvedor-de-software-carreira)
 
- **Gasto com Marketing**
+ **Custo de Marketing**
 
 Para calcular quanto deve ser gasto com o marketing foi levado em consideração a ferramenta [Google ADS](https://ads.google.com/home/), onde gastar 593 por mês vai trazer ao negócio em média de 520 a 1030 cliques por mês.
 
