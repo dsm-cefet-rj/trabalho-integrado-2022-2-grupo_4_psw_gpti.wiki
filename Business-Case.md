@@ -1,5 +1,7 @@
 # Sumário do Negócio
 
+No ramo alimentício, proporcionar maior agilidade no atendimento ao cliente e entrega do pedido é um fator essencial para um negócio bem-sucedido. Durante a pandemia do Covid-19 notou-se um crescimento considerável na demanda dos pedidos, tornando a automatização dos pedidos imprescindível ainda mais com questões como o isolamento social. Nosso projeto tem como objetivo tornar a realização de pedidos mais rápida e abrangendo o máximo de clientes possíveis, pois possibilita a montagem do lanche conforme o gosto do cliente
+
 [Plano de Negócio](https://docs.google.com/spreadsheets/d/1HsOEwoeirrK3Vva4KtjWEwt52jhcivtPN61xx6wgErM/edit?hl=pt-br#gid=0)
 
 ### Despesas 
