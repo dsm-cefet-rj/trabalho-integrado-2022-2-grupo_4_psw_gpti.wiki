@@ -1,7 +1,7 @@
 # Business Case
 [Plano de Negócio](https://docs.google.com/spreadsheets/d/1HsOEwoeirrK3Vva4KtjWEwt52jhcivtPN61xx6wgErM/edit?hl=pt-br#gid=0)
 
-## Despesas com Desenvolvedores e Gerentes
+### Despesas com Desenvolvedores e Gerentes
 
 Para calcular as despesas mensais levamos em conta quanto custaria ter 4 desenvolvedores e 4 gerentes. 
 
@@ -142,7 +142,7 @@ Total | R$ 14.976,56
 
 [Despesas](https://www.educamaisbrasil.com.br/cursos-e-faculdades/desenvolvimento-de-software/salario-de-desenvolvedor-de-software-carreira)
 
-## Despesa de Marketing
+### Despesa de Marketing
 
 Para calcular quanto deve ser gasto com o marketing foi levado em consideração a ferramenta [Google ADS](https://ads.google.com/home/), onde gastar 593 por mês vai trazer ao negócio em média de 520 a 1030 cliques por mês.
 
@@ -310,7 +310,7 @@ Total | R$     20.981,77 | 2150
 </body>
 </html>
 
-## Vendas 
+### Vendas 
 O churn rate ficou na média de 4.5%
 
 
@@ -366,7 +366,7 @@ Ano | Media de compra por pessoa
 </body>
 </html>
 
-## Custo de Aquisição de Cliente (CAC)
+### Custo de Aquisição de Cliente (CAC)
 
 CAC = (Custo de Marketing + Custo de Despesa)/ total de novos clientes 
 
@@ -488,7 +488,7 @@ Período | Marketing | Novos clientes | Despesa | CAC
 
 </html>
 
-## Ticket Médio
+### Ticket Médio
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -593,7 +593,7 @@ Brownie | 6,9 | 10% |  
 
 </html>
 
-## Fluxo de Caixa
+### Fluxo de Caixa
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -708,7 +708,7 @@ Periodo | Receita | VP Receita ( r = 13,75) | Despesa | VP Despesa ( r = 13,75%)
 </html>
 
 
-## Indicadores
+### Indicadores
 
 VPL = VPR - VPD
 
@@ -731,7 +731,7 @@ LTV 2° ano | R$ 11.840.737,53
 </body>
 </html>
 
-## Riscos
+### Riscos
 - Concorrência já consolidada(Subway)	
 - Preço base alto para média da população brasileira
 - Reputação (credibilidade dos clientes)	
@@ -740,7 +740,7 @@ LTV 2° ano | R$ 11.840.737,53
 - População cada vez mais querendo comer de maneira mais saudável
 - A segurança dos dados do cliente
 
-## Benefícios
+### Benefícios
 - Facilidade na gerencia de pedidos dos clientes	
 - Facilidade na customização do pedido	
 - Sistema online de vendas de sanduíches	
