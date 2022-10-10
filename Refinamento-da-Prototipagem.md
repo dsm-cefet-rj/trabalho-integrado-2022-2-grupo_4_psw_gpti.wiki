@@ -14,7 +14,8 @@
 |Finalizar Pedido  | | RUD | | D |
 
 
-<br><br> ## Matriz Perfil X Funcionalidade
+<br><br>
+## Matriz Perfil X Funcionalidade
 
 |            | Usuario | Restaurante | Priorização dos Requisitos |
 | ------------- | ------------- |  --------| --------- |
