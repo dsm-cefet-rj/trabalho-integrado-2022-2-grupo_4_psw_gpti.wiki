@@ -13,3 +13,14 @@ Portanto os gastos mensais serão = 14076,56
 
 
 [Despesas](https://www.educamaisbrasil.com.br/cursos-e-faculdades/desenvolvimento-de-software/salario-de-desenvolvedor-de-software-carreira)
+
+## Despesa de Marketing
+
+Para calcular quanto deve ser gasto com o marketing foi levado em consideração a ferramenta [Google ADS](https://ads.google.com/home/), onde gastar 593 por mês vai trazer ao negócio em média de 520 a 1030 cliques por mês.
+
+| Periodo | Marketing | Novos Clientes |
+| :---         |     :---:      |          ---: |
+| 1   | git status     | git status    |
+| 2     | git diff       | git diff      |
+| 2     | git diff       | git diff      |
+
