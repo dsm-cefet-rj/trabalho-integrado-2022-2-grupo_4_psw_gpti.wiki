@@ -1,12 +1,12 @@
 # Principais Stakeholders
 
-### Internos 
+**Internos **
 
 - Gestores 
 
 - Desenvolvedores 
 
-### Externos 
+**Externos **
 
 - Concorrentes (Subway) 
 
@@ -34,10 +34,10 @@
 
 # Recursos Disponíveis 
 
-### Funcionários 
+**Funcionários** 
 
 * Desenvolvedores (4): Andressa dos Santos, Luíz André, Miguel Ângelo, Simão Gabriel. 
 
 * Gerentes de projeto (4): Victor Antônio, João Bello, Caique Ribeiro, Pedro Gonçalves. 
 
-### Equipamentos para convecção do aplicativo como computadores e softwares para desenvolvimento. 
+Equipamentos para convecção do aplicativo como computadores e softwares para desenvolvimento. 
