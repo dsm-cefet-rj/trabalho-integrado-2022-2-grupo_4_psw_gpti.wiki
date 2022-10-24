@@ -1,5 +1,6 @@
 ## EAP
 
-![image](https://user-images.githubusercontent.com/90225653/197612523-be83d009-2a75-40af-b30d-52cffc5b2412.png)
+![image](https://user-images.githubusercontent.com/90225653/197630850-d1b8e0ae-78b4-413b-8e2c-855a68474c39.png)
+
 
 ## Cronograma
