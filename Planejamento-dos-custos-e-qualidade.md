@@ -31,4 +31,9 @@ Após as entregas no cronograma, ocorrerão as validações dos entregáveis, at
 
 ![image](https://user-images.githubusercontent.com/90225653/199108509-2c2220e9-b8fe-455a-8f31-908f309348ec.png)
 
+## Papel da Gerência
 
+- João: Realizará testes exploratórios das atividades feitas pelo Simão que é responsável pela entidade Produto.
+- Pedro: Realizará testes exploratórios das atividades feitas pelo Luiz que é responsável pela entidade Pedidos.
+- Victor: Realizará testes exploratórios das atividades feitas pelo Miguel que é responsável pela entidade Chat.
+- Caique e Cassio : Realizarão testes exploratórios das atividades feitas pela Andressa que é responsável pela entidade Pagamento.
