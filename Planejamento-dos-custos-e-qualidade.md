@@ -1,6 +1,7 @@
 ## Planejamento de Custos
 
 ![Captura de tela 2022-10-31 201749](https://user-images.githubusercontent.com/102885224/199127566-ba41be08-604d-4117-b7da-e4c21ea7cfe3.png)
+
 ![a](https://user-images.githubusercontent.com/102885224/199127877-1776027a-196f-458f-84ed-5e736c17b833.png)
 
 ## Padrões de Qualidade
@@ -28,9 +29,6 @@
 ## Garantia de Qualidade
 
 Após as entregas no cronograma, ocorrerão as validações dos entregáveis, através de diferentes plataformas, como o google meet e o whatsapp, para troca de mensagens, com a finalidade de consertar os erros e otimizar os resultados apresentados.	
-
-## Diagrama de Ishikawa
-![Diagrama de Ishikawa (1)](https://user-images.githubusercontent.com/90225653/199104247-094f399a-2979-4a25-b7e3-2c9f4b3c8597.png)
 
 ## Fluxograma do controle de qualidade
 
