@@ -4,15 +4,16 @@
 
 ## EAR (Estrutura Analítica de Riscos)
 
-![image](https://user-images.githubusercontent.com/59292768/200320484-3b036deb-818c-4dc7-ba6b-31594ddb7245.png)
-[EAR - GRUPO 4.xlsx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_4_psw_gpti/files/9951911/EAR.-.GRUPO.4.xlsx)
+![image](https://user-images.githubusercontent.com/59292768/200321041-d73118c8-bea4-4012-8e25-f4c53e1e5151.png)
 
 ## Impactos e Probabilidades 
 
-[Impactos e Probabilidades.xlsx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_4_psw_gpti/files/9951915/Impactos.e.Probabilidades.xlsx)
+![image](https://user-images.githubusercontent.com/59292768/200321212-a87acc27-ec0d-4399-8701-90b4384c60de.png)
+
 
 ## Análise Quantitativa de Riscos
 
-[Análise quantitativa de riscos.xlsx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_4_psw_gpti/files/9951917/Analise.quantitativa.de.riscos.xlsx)
+![image](https://user-images.githubusercontent.com/59292768/200321507-95b786c9-2984-4195-88cb-a6c928365db8.png)
+
 
 
