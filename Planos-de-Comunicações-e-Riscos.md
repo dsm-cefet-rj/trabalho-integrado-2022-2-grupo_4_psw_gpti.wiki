@@ -13,7 +13,7 @@
 
 ## Análise Quantitativa de Riscos
 
-![image](https://user-images.githubusercontent.com/59292768/200321507-95b786c9-2984-4195-88cb-a6c928365db8.png)
+![image](https://user-images.githubusercontent.com/59292768/200322160-655b241e-2c24-4246-a852-ef1e308e0709.png)
 
 
 
