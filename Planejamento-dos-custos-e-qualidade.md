@@ -1,8 +1,8 @@
 ## Planejamento de Custos
 
-![Captura de tela 2022-10-31 201749](https://user-images.githubusercontent.com/102885224/199127566-ba41be08-604d-4117-b7da-e4c21ea7cfe3.png)
+![Captura de tela 2022-11-07 151751](https://user-images.githubusercontent.com/102885224/200385256-3e66ffb9-17cb-4165-a4ed-b7eabf79e36b.png)
 
-![a](https://user-images.githubusercontent.com/102885224/199127877-1776027a-196f-458f-84ed-5e736c17b833.png)
+![Captura de tela 2022-11-07 151824](https://user-images.githubusercontent.com/102885224/200385278-3aced444-a745-46f4-8a22-3136bf4fc018.png)
 
 ## Padrões de Qualidade
 
