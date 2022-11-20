@@ -14,7 +14,8 @@
 # 
 ## Fluxograma do controle de qualidade
 
-![image](https://user-images.githubusercontent.com/90225653/199108509-2c2220e9-b8fe-455a-8f31-908f309348ec.png)
+![_Fluxograma (2)](https://user-images.githubusercontent.com/90225653/202919650-7f742de0-994e-421a-b905-afc1ea8e8ad7.jpg)
+
 
 ## Papel da Gerência
 
