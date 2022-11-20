@@ -8,11 +8,11 @@ No ramo alimentício, proporcionar maior agilidade no atendimento ao cliente e e
 
 **Salário dos Desenvolvedores e Gerentes**
 
-Para calcular as despesas mensais levamos em conta quanto custaria ter 4 desenvolvedores e 4 gerentes. 
+Para calcular as despesas mensais levamos em conta quanto custaria ter 4 desenvolvedores e 5 gerentes. 
 
-Então os desenvolvedores foram R$1844,14 x 4 = R$ 7.376,56 e os gerentes R$1900 x 4 = R$7600
+Então os desenvolvedores foram R$1.133,00 x 4 = R$ 4.532,00 e os gerentes R$1.757,00 x 5 = R$ 8.785,00
 
-Portanto os gastos mensais serão = 14976,56
+Portanto os gastos mensais serão = R$ 13.317,00
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
