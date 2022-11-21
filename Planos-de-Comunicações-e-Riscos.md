@@ -1,6 +1,7 @@
 ## Plano de Comunicações
 
-[Plano de comunicações](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_4_psw_gpti/files/9955163/Comunicacoes.GPTI.xlsx)
+[Comunicacoes.GPTI.xlsx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_4_psw_gpti/files/10060987/Comunicacoes.GPTI.xlsx)
+
 
 
 ## Riscos
