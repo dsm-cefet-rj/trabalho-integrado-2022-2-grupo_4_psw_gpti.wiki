@@ -1,8 +1,11 @@
 ## Planejamento de Custos
 
-![Captura de tela 2022-11-07 151751](https://user-images.githubusercontent.com/102885224/200385256-3e66ffb9-17cb-4165-a4ed-b7eabf79e36b.png)
+![tarefas](https://user-images.githubusercontent.com/102885224/203157043-83ac85cb-6b3f-43e5-a83f-694dc6213f48.png)
 
-![Captura de tela 2022-11-07 151824](https://user-images.githubusercontent.com/102885224/200385278-3aced444-a745-46f4-8a22-3136bf4fc018.png)
+![reserva](https://user-images.githubusercontent.com/102885224/203157072-7878c62b-9425-4f46-860d-54807651279a.png)
+
+![orçamento](https://user-images.githubusercontent.com/102885224/203157090-935198e3-815d-4539-a383-279368ed0e70.png)
+
 
 ## Ferramentas
 - Sistema de controle do andamento do software (GitHub).
