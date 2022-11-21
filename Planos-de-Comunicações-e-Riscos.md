@@ -16,7 +16,6 @@
 
 **Análise Quantitativa de Riscos**
 
-![image](https://user-images.githubusercontent.com/59292768/202976331-d2581cff-94c1-4e40-af40-0e26d8c35839.png)
-
+![Riscos](https://user-images.githubusercontent.com/102885224/203134259-faaebfa4-a33a-470d-a958-1ee36e195fa6.png)
 
 
