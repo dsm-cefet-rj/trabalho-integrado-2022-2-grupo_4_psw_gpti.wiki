@@ -19,6 +19,7 @@
 
 ![_Fluxograma (2)](https://user-images.githubusercontent.com/90225653/202919650-7f742de0-994e-421a-b905-afc1ea8e8ad7.jpg)
 
+Após a finalização de uma tarefa o gerente testa se aprovado, a funcionalidade é implementada e a tarefa finalizada, se não for aprovado o problema é sinalizado pelo testador, corrigido pelo programador e novamente testado pelo gerente.
 
 ## Papel da Gerência
 
