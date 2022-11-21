@@ -1,6 +1,7 @@
 ## EAP
 
-![image](https://user-images.githubusercontent.com/90225653/197638707-f9496608-2051-45fd-a174-ecb39fd298b9.png)
+
+![WhatsApp Image 2022-11-21 at 12 12 57](https://user-images.githubusercontent.com/90225653/203131865-a6808f39-3492-48d1-8f39-c72887591fad.jpeg)
 
 
 ## Cronograma
