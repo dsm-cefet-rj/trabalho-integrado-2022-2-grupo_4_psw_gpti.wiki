@@ -7,7 +7,7 @@
 
 **EAR (Estrutura Analítica de Riscos)**
 
-![image](https://user-images.githubusercontent.com/59292768/200321041-d73118c8-bea4-4012-8e25-f4c53e1e5151.png)
+![image](https://user-images.githubusercontent.com/59292768/202976165-102cd8dd-dee8-459e-821b-559a5e28f0f5.png)
 
 **Impactos e Probabilidades** 
 
@@ -16,7 +16,7 @@
 
 **Análise Quantitativa de Riscos**
 
-![image](https://user-images.githubusercontent.com/59292768/200322160-655b241e-2c24-4246-a852-ef1e308e0709.png)
+![image](https://user-images.githubusercontent.com/59292768/202976331-d2581cff-94c1-4e40-af40-0e26d8c35839.png)
 
 
 
