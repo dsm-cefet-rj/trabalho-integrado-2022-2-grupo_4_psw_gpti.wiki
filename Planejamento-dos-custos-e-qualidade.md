@@ -2,7 +2,7 @@
 
 ![tarefas](https://user-images.githubusercontent.com/102885224/203157043-83ac85cb-6b3f-43e5-a83f-694dc6213f48.png)
 
-![reserva](https://user-images.githubusercontent.com/102885224/203157072-7878c62b-9425-4f46-860d-54807651279a.png)
+![Riscos certo](https://user-images.githubusercontent.com/102885224/203160077-80241281-86bc-4148-b6c2-ee1ccc199f02.png)
 
 ![orçamento](https://user-images.githubusercontent.com/102885224/203157090-935198e3-815d-4539-a383-279368ed0e70.png)
 
