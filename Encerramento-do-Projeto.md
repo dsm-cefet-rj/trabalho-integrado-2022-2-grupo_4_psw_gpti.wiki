@@ -1,4 +1,4 @@
-# Encerramento do Projeto
+<h1> Encerramento do Projeto
 
 ## Lições aprendidas
 
