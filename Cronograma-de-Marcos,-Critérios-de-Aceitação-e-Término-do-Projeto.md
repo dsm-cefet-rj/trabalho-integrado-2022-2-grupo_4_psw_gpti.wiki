@@ -11,6 +11,7 @@ Os critérios para aceitação do projeto definidos foram:
 * Possibilidade do pagamento do pedido pelos meios oferecidos. 
 * Possiblidade de acompanhar o status do pedido.
 * Possibilidade do atendimento via chat. 
+* Disponibilidade de escolher os produtos para compra
 
 # Término do Projeto 
 O projeto poderá ser considerado terminado após as entregas do front-end, back-end e da fase de testagem dentro do cronograma de marcos previsto e se o produto estiver de acordo com os critérios de aceitação planejados.
